@@ -1,0 +1,9 @@
+phonenumbers>=9.0.0,<10.0.0
+pdfplumber>=0.11.0,<0.12.0
+python-dateutil>=2.9.0,<3.0.0
+pycountry>=26.0.0,<27.0.0
+pytest>=9.0.0,<10.0.0
+
+# Only needed if you regenerate the Stage 1 design PDF or the sample
+# resume PDF (scripts/, not the pipeline itself).
+reportlab>=4.4.0,<5.0.0

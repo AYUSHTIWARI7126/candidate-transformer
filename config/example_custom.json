@@ -1,0 +1,12 @@
+{
+  "fields": [
+    { "path": "full_name", "type": "string", "required": true },
+    { "path": "emails[0]", "from": "primary_email", "type": "string", "required": true },
+    { "path": "phones[0]", "from": "primary_phone", "type": "string", "normalize": "E164" },
+    { "path": "skills[].name", "from": "skills", "type": "string[]" },
+    { "path": "headline", "type": "string" }
+  ],
+  "include_confidence": true,
+  "include_provenance": false,
+  "on_missing": "omit"
+}
